@@ -1,0 +1,99 @@
+/* index.css */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quiz-container {
+  background-color: #ffffff;
+  width: 500px;
+  max-width: 90%;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  color: #333333;
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+h2 {
+  color: #555555;
+  font-size: 20px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+ul {
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+  margin: 12px 0;
+  padding: 15px 20px;
+  background-color: #f1f5f9;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #111827;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+li:hover {
+  background-color: #e0e7ff;
+  transform: translateY(-3px);
+  border-color: #3b82f6;
+}
+
+li.selected {
+  background-color: #3b82f6;
+  color: white;
+  border-color: #2563eb;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #059669;
+  transform: translateY(-3px);
+}
+
+.quiz-container {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
